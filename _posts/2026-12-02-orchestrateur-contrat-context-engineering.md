@@ -7,6 +7,7 @@ image: assets/images/orchestrateur-contrat-context-engineering.jpg
 categories: ai
 tags: [Agents IA, Orchestration, Context Engineering, Software Factory, Gouvernance]
 description: "Une proposition d’architecture pour vérifier un contrat d’exécution, construire le contexte minimal de chaque agent et piloter modèles, outils, budgets, retries et preuves."
+mermaid: true
 ---
 
 Dans la [première partie consacrée au Software Factory Handoff](/software-factory-handoff/), le contrat d’exécution établit une frontière entre la conception approuvée et la Software Factory. Il identifie le lot autorisé, la révision Git, les artefacts applicables, les dépendances, les limites et les preuves attendues.

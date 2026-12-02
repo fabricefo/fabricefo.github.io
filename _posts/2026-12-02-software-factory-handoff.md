@@ -7,6 +7,7 @@ image: assets/images/software-factory-handoff.jpg
 categories: ai
 tags: [Agents IA, Software Factory, SDD, GitLab, Gouvernance]
 description: "Une proposition d’architecture pour transmettre des spécifications approuvées à une Software Factory agentique sans perdre le contrôle du périmètre, des dépendances et des preuves d’exécution."
+mermaid: true
 ---
 
 L’arrivée des agents de développement transforme la chaîne de livraison logicielle. Le problème n’est plus seulement de générer du code, mais de garantir que le bon travail est exécuté à partir des bonnes exigences, dans un périmètre autorisé et avec des preuves permettant de vérifier le résultat.

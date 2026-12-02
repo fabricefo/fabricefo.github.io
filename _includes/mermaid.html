@@ -1,0 +1,36 @@
+<style>
+.article-post .mermaid {
+    margin: 2rem 0;
+    text-align: center;
+    background: transparent;
+}
+
+.article-post .mermaid svg {
+    max-width: 100%;
+    height: auto;
+}
+</style>
+
+<script type="module">
+try {
+    const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@12.4.1/dist/mermaid.esm.min.mjs');
+    const blocks = document.querySelectorAll('article pre > code.language-mermaid');
+
+    blocks.forEach((code) => {
+        const container = document.createElement('pre');
+        container.className = 'mermaid';
+        container.textContent = code.textContent;
+        code.parentElement.replaceWith(container);
+    });
+
+    mermaid.initialize({
+        startOnLoad: false,
+        securityLevel: 'strict',
+        theme: 'default'
+    });
+
+    await mermaid.run({ querySelector: 'article .mermaid' });
+} catch (error) {
+    console.error('Unable to render Mermaid diagrams.', error);
+}
+</script>
